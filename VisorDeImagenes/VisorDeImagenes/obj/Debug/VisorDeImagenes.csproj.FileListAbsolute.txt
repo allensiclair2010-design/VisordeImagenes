@@ -1,0 +1,11 @@
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.csproj.AssemblyReference.cache
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.Properties.Resources.resources
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.csproj.GenerateResource.cache
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.csproj.CoreCompileInputs.cache
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\bin\Debug\VisorDeImagenes.exe.config
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\bin\Debug\VisorDeImagenes.exe
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\bin\Debug\VisorDeImagenes.pdb
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.Form1.resources
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.exe
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.pdb
+E:\Codigos de Visual\VisorDeImagenes\VisorDeImagenes\obj\Debug\VisorDeImagenes.exe.config
